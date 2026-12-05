@@ -16,4 +16,5 @@ Favorite foods at/ around UCSD:
 1. BLT 🍞🥓🥬🍅🍞 from Minerva's Cafe in Franklin Antonio Hall (FAH)
 1. Curry Up Now Chicken Tikka Masala
 1. Dirty Birds peperoni pizza with Tapex chocolate milk tea with boba 
+
 [Next Page](./fun.html)
