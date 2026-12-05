@@ -1,3 +1,3 @@
 ---
-I love _Stranger Things_!\n
+I love _Stranger Things_!
 ![->](./stranger-things.png)
