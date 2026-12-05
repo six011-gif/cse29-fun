@@ -1,20 +1,20 @@
-# Elena Tomson 
-* Role: TA  
+# Sihan Xu
+* Role: Student  
 * Team: Labs!
-* Year at UCSD: 5 (1st year Masters)
+* Year at UCSD: 0 (Just transferred form bay)
 
 ## Favorites
 Favorite CSE29 topic: malloc and free  
-Favorite UCSD class: CSE125 or CSE169
+Favorite UCSD class: CSE29 and CSE21
 
-Favorite food: *pasta*  
-Favorite drink: **Orange juice**  
-Favorite emoji: 🥠  
+Favorite food: *Beef Stew*  
+Favorite drink: **Diet Coke**  
+Favorite emoji: 😂  
 Favorite ascii string: :)  
-Favorite spot on campus: couch on the second floor of CSE  
+Favorite spot on campus: Geisel Library  
 Favorite foods at/ around UCSD: 
-1. BLT 🍞🥓🥬🍅🍞 from Minerva's Cafe in Franklin Antonio Hall (FAH)
-1. Curry Up Now Chicken Tikka Masala
-1. Dirty Birds peperoni pizza with Tapex chocolate milk tea with boba 
+1. Pho Cow Cali - HOUSE SPECIAL
+1. innout - Double Double and animal-style fries
+1. Jollibee 
 
 [Next Page](./fun.html)
